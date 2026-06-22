@@ -8,7 +8,7 @@ function App() {
   const students = [
     {
       id: 1,
-      name: "Sivani Mishra",
+      name: "Saumya Mishra",
       course: "B.Tech CSE",
       year: "1st Year",
       cgpa: "9.5",
